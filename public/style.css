@@ -3,7 +3,7 @@
   color-scheme:dark;
   --bg:#060a12;--bg2:#0a1020;--card:#0d1526;--card2:#111c33;
   --fg:#d7e3f4;--muted:#6f84a3;--line:#1c2a45;
-  --accent:#00e5ff;--wan:#ffb020;--lan:#00e5ff;--ok:#39ff88;--err:#ff4d6d;
+  --accent:#00e5ff;--up:#ffb020;--down:#00e5ff;--ok:#39ff88;--err:#ff4d6d;
   --mono:ui-monospace,"JetBrains Mono","Fira Code","SF Mono",Menlo,Consolas,monospace;
 }
 *{box-sizing:border-box}
