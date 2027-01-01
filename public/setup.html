@@ -8,12 +8,11 @@
 <style>
 main{max-width:660px;margin:0 auto;padding:28px 16px 56px}
 h1{font-size:20px;margin:0 0 4px}
-h1::before{content:"$ ";color:var(--ok)}
 p.sub{color:var(--muted);margin:0 0 22px}
-.card{padding:20px;margin-bottom:22px}
-h2{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:0 0 14px}
+.card{padding:22px;margin-bottom:22px}
+h2{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);font-weight:650;margin:0 0 14px}
 label{display:block;font-weight:600;font-size:12.5px;margin:12px 0 4px}
-input[type=text],input[type=password],input[type=number],select{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;background:#070d1a;color:var(--fg);font:inherit;box-shadow:inset 0 2px 6px rgba(0,0,0,.45)}
+input[type=text],input[type=password],input[type=number],select{width:100%;padding:9px 11px;border:1px solid #dde1e8;border-radius:10px;background:#fff;color:var(--fg);font:inherit}
 .hint{color:var(--muted);font-size:12px;margin-top:4px}
 .check{display:flex;gap:8px;align-items:center;font-weight:400;margin-top:14px}
 .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:18px}
@@ -28,7 +27,7 @@ input[type=text],input[type=password],input[type=number],select{width:100%;paddi
   <h1>Configurazione OPNsense Monitor</h1>
   <p class="sub">Collega il monitor al tuo router e scegli quali interfacce misurare.</p>
 
-  <div class="card slab">
+  <div class="card">
     <h2>1 · Router</h2>
     <label for="host">Indirizzo IP o hostname</label>
     <input id="host" type="text" placeholder="192.168.1.1" autocomplete="off">
@@ -45,7 +44,7 @@ input[type=text],input[type=password],input[type=number],select{width:100%;paddi
     <div id="m1" class="msg"></div>
   </div>
 
-  <div class="card slab" id="step2" hidden>
+  <div class="card" id="step2" hidden>
     <h2>2 · Interfacce</h2>
     <div class="hint" style="margin:-6px 0 8px">Spunta le interfacce da monitorare e assegna il ruolo. La dashboard mostra Download e Upload delle interfacce con ruolo WAN; quelle LAN vengono registrate ma non mostrate (restano nell'export CSV).</div>
     <div id="ifs"></div>
