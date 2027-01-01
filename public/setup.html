@@ -47,7 +47,7 @@ input[type=text],input[type=password],input[type=number],select{width:100%;paddi
 
   <div class="card slab" id="step2" hidden>
     <h2>2 · Interfacce</h2>
-    <div class="hint" style="margin:-6px 0 8px">Spunta le interfacce da monitorare e assegna il ruolo. I consumi vengono sommati per ruolo (WAN / LAN).</div>
+    <div class="hint" style="margin:-6px 0 8px">Spunta le interfacce da monitorare e assegna il ruolo. La dashboard mostra Download e Upload delle interfacce con ruolo WAN; quelle LAN vengono registrate ma non mostrate (restano nell'export CSV).</div>
     <div id="ifs"></div>
     <label for="poll">Intervallo di lettura (secondi)</label>
     <input id="poll" type="number" min="5" max="600" value="30">
