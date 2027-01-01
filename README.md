@@ -1,6 +1,6 @@
 # OPNsense Monitor
 
-Dashboard HTML (tema terminale neon, grafici 3D a colonne o linee) per monitorare i consumi di dati del router OPNsense: totali **orari, giornalieri e mensili**, divisi per **WAN** e **LAN** (ricevuti / inviati). Nessuna dipendenza esterna, nessun CDN.
+Dashboard HTML (tema chiaro, grafico a colonne o linee con sfumature) per monitorare i consumi di dati del router OPNsense: totali **orari, giornalieri e mensili** della **WAN**, con Download (ricevuti) e Upload (inviati) separati. La LAN resta solo nell'export CSV. Nessuna dipendenza esterna, nessun CDN.
 
 ## Avvio con Docker
 
