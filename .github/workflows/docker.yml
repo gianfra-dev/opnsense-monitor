@@ -24,7 +24,7 @@ jobs:
         with:
           images: ghcr.io/gianfra-dev/opnsense-monitor
           tags: |
-            type=raw,value=latest,enable={{is_default_branch}}
+            type=raw,value=latest,enable=${{ github.ref == 'refs/heads/main' }}
             type=ref,event=branch
             type=semver,pattern={{version}}
       - uses: docker/build-push-action@v6
